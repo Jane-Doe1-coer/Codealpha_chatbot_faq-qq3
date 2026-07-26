@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ Chatbot - AI-Powered Q&A Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <i class="fas fa-robot"></i>
+                    <span>FAQ Chatbot Dashboard</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#" onclick="switchTab('chat')" class="nav-link active">Chat Workspace</a></li>
+                    <li><a href="#" onclick="switchTab('browse')" class="nav-link">Browse FAQs</a></li>
+                    <li><a href="#" onclick="switchTab('settings')" class="nav-link">Settings</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <button class="icon-btn" onclick="toggleTheme()" title="Toggle Dark Mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="icon-btn" onclick="clearHistory()" title="Clear Chat History">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Dashboard Container -->
+    <main class="dashboard-layout">
+        <!-- ============ LEFT SIDEBAR: Live Trackers (Always Available) ============ -->
+        <aside class="metrics-sidebar">
+            <div class="sidebar-card">
+                <h3><i class="fas fa-chart-line"></i> Live Trackers</h3>
+                <div class="mini-stats">
+                    <div class="mini-stat-card">
+                        <div class="mini-stat-icon text-primary"><i class="fas fa-comments"></i></div>
+                        <div class="mini-stat-content">
+                            <h4 id="sideTotalQuestions">0</h4>
+                            <p>Total Questions</p>
+                        </div>
+                    </div>
+                    <div class="mini-stat-card">
+                        <div class="mini-stat-icon text-success"><i class="fas fa-check-circle"></i></div>
+                        <div class="mini-stat-content">
+                            <h4 id="sideMatchedQuestions">0</h4>
+                            <p>Matched Answers</p>
+                        </div>
+                    </div>
+                    <div class="mini-stat-card">
+                        <div class="mini-stat-icon text-warning"><i class="fas fa-percentage"></i></div>
+                        <div class="mini-stat-content">
+                            <h4 id="sideAvgRelevance">0%</h4>
+                            <p>Avg Relevance</p>
+                        </div>
+                    </div>
+                    <div class="mini-stat-card">
+                        <div class="mini-stat-icon text-info"><i class="fas fa-clock"></i></div>
+                        <div class="mini-stat-content">
+                            <h4 id="sideSessionTime">0m</h4>
+                            <p>Session Time</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-card chart-sidebar-card">
+                <h3>Match Success Rate</h3>
+                <div class="chart-wrapper-side">
+                    <canvas id="sideSuccessChart"></canvas>
+                </div>
+            </div>
+            
+            <div class="sidebar-card chart-sidebar-card">
+                <h3>Relevance Distribution</h3>
+                <div class="chart-wrapper-side">
+                    <canvas id="sideRelevanceChart"></canvas>
+                </div>
+            </div>
+        </aside>
+
+        <!-- ============ RIGHT WORKSPACE: Content Area ============ -->
+        <div class="workspace-content">
+            <!-- ============ CHAT TAB ============ -->
+            <section id="chat" class="tab-content active">
+                <div class="chat-container">
+                    <!-- Chat Messages -->
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message bot-message">
+                            <div class="message-avatar">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="message-content">
+                                <p>👋 Hello! I'm your AI FAQ Chatbot. I've loaded 75 delivery and e-commerce FAQs and am connected to your local Llama-3.2 LLM via Ollama.</p>
+                                <small>Ready to help</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chat Input Section -->
+                    <div class="chat-input-section">
+                        <!-- Quick-Reply Action Chips (No Emojis) -->
+                        <div class="action-chips" id="actionChips">
+                            <button class="chip-btn" onclick="sendChipQuery('Track Order')">Track Order</button>
+                            <button class="chip-btn" onclick="sendChipQuery('Delivery Delay')">Delivery Delay</button>
+                            <button class="chip-btn" onclick="sendChipQuery('Change Address')">Change Address</button>
+                            <button class="chip-btn" onclick="sendChipQuery('International Rates')">International Rates</button>
+                            <button class="chip-btn" onclick="sendChipQuery('Damaged Package')">Damaged Package</button>
+                            <button class="chip-btn" onclick="sendChipQuery('Return Policy')">Return Policy</button>
+                            <button class="chip-btn" onclick="sendChipQuery('Locker Pickup')">Locker Pickup</button>
+                        </div>
+
+                        <div class="input-wrapper">
+                            <input 
+                                type="text" 
+                                id="userInput" 
+                                placeholder="Ask your delivery or order question here..." 
+                                class="chat-input"
+                                onkeypress="handleKeyPress(event)"
+                            >
+                            <button class="send-btn" onclick="sendMessage()">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                        <div class="input-options">
+                            <button class="option-btn" onclick="suggestFAQs()">
+                                <i class="fas fa-lightbulb"></i> Get Suggestions
+                            </button>
+                            <button class="option-btn" onclick="browseRandomFAQ()">
+                                <i class="fas fa-random"></i> Random FAQ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ BROWSE TAB ============ -->
+            <section id="browse" class="tab-content">
+                <div class="browse-container">
+                    <!-- Search Bar -->
+                    <div class="search-section">
+                        <div class="search-wrapper">
+                            <i class="fas fa-search"></i>
+                            <input 
+                                type="text" 
+                                id="searchInput" 
+                                placeholder="Search FAQs..." 
+                                class="search-input"
+                                onkeyup="searchFAQs()"
+                            >
+                            <button class="clear-search" onclick="clearSearch()" style="display: none;">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- FAQ List -->
+                    <div class="faq-list" id="faqList">
+                        <div class="loading">
+                            <div class="spinner"></div>
+                            <p>Loading FAQs...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ SETTINGS TAB ============ -->
+            <section id="settings" class="tab-content">
+                <div class="settings-container">
+                    <div class="settings-card">
+                        <h2>Chatbot Settings</h2>
+                        
+                        <div class="setting-group">
+                            <label class="setting-label">
+                                <span>Similarity Threshold</span>
+                                <small>Lower value = more matches (0.0 - 1.0)</small>
+                            </label>
+                            <div class="threshold-control">
+                                <input 
+                                    type="range" 
+                                    id="thresholdSlider" 
+                                    min="0" 
+                                    max="1" 
+                                    step="0.05" 
+                                    value="0.3"
+                                    class="slider"
+                                    oninput="updateThreshold(this.value)"
+                                >
+                                <div class="threshold-display">
+                                    <span id="thresholdValue">0.3</span>
+                                    <span class="threshold-label">(30%)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="setting-group">
+                            <label class="setting-label">
+                                <input type="checkbox" id="autoSuggest" checked>
+                                <span>Auto-show suggestions for low confidence</span>
+                            </label>
+                        </div>
+
+                        <div class="setting-group">
+                            <label class="setting-label">
+                                <input type="checkbox" id="showRelevanceScore" checked>
+                                <span>Show relevance scores</span>
+                            </label>
+                        </div>
+
+                        <div class="setting-group">
+                            <label class="setting-label">
+                                <input type="checkbox" id="enableNotifications" checked>
+                                <span>Enable notifications</span>
+                            </label>
+                        </div>
+
+                        <div class="divider"></div>
+
+                        <h3>About</h3>
+                        <div class="about-section">
+                            <p><strong>FAQ Chatbot Dashboard</strong></p>
+                            <p>Version 3.0 - Live Dashboard Edition</p>
+                            <p>Powered by NLTK, Sentence-Transformers, and Ollama</p>
+                            <p>
+                                <small>Embeddings: all-MiniLM-L6-v2 (Local)</small><br>
+                                <small>Conversational LLM: llama3.2:1b (Ollama)</small>
+                            </p>
+                        </div>
+
+                        <div class="button-group">
+                            <button class="btn btn-secondary" onclick="exportSettings()">
+                                <i class="fas fa-download"></i> Export Settings
+                            </button>
+                            <button class="btn btn-primary" onclick="saveSettings()">
+                                <i class="fas fa-save"></i> Save Settings
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Toast Notifications -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Modal for FAQ Details -->
+    <div id="faqModal" class="modal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeFAQModal()">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div id="loadingSpinner" class="global-spinner" style="display: none;">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
