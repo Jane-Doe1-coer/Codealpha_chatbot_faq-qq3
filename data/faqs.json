@@ -1,0 +1,379 @@
+{
+  "faqs": [
+    {
+      "id": 1,
+      "question": "What are your business hours?",
+      "answer": "We are open Monday to Friday from 9 AM to 6 PM, and Saturday from 10 AM to 4 PM. We are closed on Sundays and public holidays."
+    },
+    {
+      "id": 2,
+      "question": "How long does shipping take?",
+      "answer": "Standard shipping takes 5-7 business days. Express shipping takes 2-3 business days. Overnight shipping is available for an additional fee."
+    },
+    {
+      "id": 3,
+      "question": "What is your return policy?",
+      "answer": "We offer a 30-day money-back guarantee on all products. Items must be in original condition with all packaging and documentation."
+    },
+    {
+      "id": 4,
+      "question": "Do you offer international shipping?",
+      "answer": "Yes, we ship to over 150 countries worldwide. International shipping costs vary by location and weight. Customs duties may apply."
+    },
+    {
+      "id": 5,
+      "question": "How can I track my order?",
+      "answer": "You can track your order using the tracking number provided in your shipping confirmation email. Enter it on our website or the carrier's website."
+    },
+    {
+      "id": 6,
+      "question": "What payment methods do you accept?",
+      "answer": "We accept credit cards (Visa, Mastercard, American Express), PayPal, Apple Pay, Google Pay, and bank transfers."
+    },
+    {
+      "id": 7,
+      "question": "Is my personal information secure?",
+      "answer": "Yes, we use SSL encryption and follow industry standards for data protection. Your information is never shared with third parties without your consent."
+    },
+    {
+      "id": 8,
+      "question": "How do I reset my password?",
+      "answer": "Click on 'Forgot Password' on the login page and enter your email. You'll receive a link to reset your password within 5 minutes."
+    },
+    {
+      "id": 9,
+      "question": "Do you have a loyalty program?",
+      "answer": "Yes! Join our loyalty program to earn points on every purchase. Points can be redeemed for discounts, free shipping, or exclusive products."
+    },
+    {
+      "id": 10,
+      "question": "Can I cancel my order?",
+      "answer": "Orders can be cancelled within 24 hours of purchase. After that, you may need to return the item once received. Contact our support team for assistance."
+    },
+    {
+      "id": 11,
+      "question": "What if my package is delayed?",
+      "answer": "If your package is delayed, first check the tracking details sent to your email. Weather, high volumes, or customs inspections can cause delays. If there has been no tracking update for more than 3 business days, contact our support team."
+    },
+    {
+      "id": 12,
+      "question": "My order says delivered but I didn't get it?",
+      "answer": "Occasionally, carriers mark packages as delivered prematurely. Please check around your porch, mailbox, back door, or ask your neighbors. If you still cannot find it after 24 hours, contact the carrier directly with your tracking number, or reach out to our support."
+    },
+    {
+      "id": 13,
+      "question": "Can I change my delivery address after shipping?",
+      "answer": "Once an order has left our warehouse and is in transit, we cannot change the delivery address. You can try contacting the courier company directly using your tracking number to request a redirection or pickup at a local depot."
+    },
+    {
+      "id": 14,
+      "question": "Do you require a signature?",
+      "answer": "Standard shipments do not require a signature and will be left in a safe spot if you are not home. However, high-value orders (above $200) or express shipments may require a signature. You can specify delivery instructions during checkout."
+    },
+    {
+      "id": 15,
+      "question": "What if I'm not home for delivery?",
+      "answer": "If a signature is required and you are not home, the carrier will leave a delivery attempt card with instructions on how to schedule a redelivery or where to pick up your package at a local postal office/sorting facility."
+    },
+    {
+      "id": 16,
+      "question": "Do you offer same-day or next-day shipping?",
+      "answer": "Yes, we offer next-day delivery for select zip codes on orders placed before 1:00 PM local time. Same-day delivery is currently only available for select metropolitan cities. Shipping fees for these fast options will be calculated at checkout."
+    },
+    {
+      "id": 17,
+      "question": "Do you deliver to P.O. Boxes or APO/FPO?",
+      "answer": "Yes, we ship to P.O. Boxes and APO/FPO/DPO military addresses using standard postal services. Express and overnight deliveries are not available for these address types as courier services (like FedEx or DHL) cannot deliver to them."
+    },
+    {
+      "id": 18,
+      "question": "What if my package arrives damaged?",
+      "answer": "We are sorry to hear that! Please inspect your package upon delivery. If the items are damaged, take photos of the packaging and items immediately and email them to support@ourcompany.com within 48 hours of delivery. We will arrange a replacement or refund."
+    },
+    {
+      "id": 19,
+      "question": "Can I schedule a delivery time?",
+      "answer": "Standard and express shipping dates are estimates and cannot be scheduled for specific times. However, for large freight or bulk deliveries, the carrier will contact you in advance to schedule a convenient delivery window."
+    },
+    {
+      "id": 20,
+      "question": "Do you deliver on weekends or holidays?",
+      "answer": "Standard shipping deliveries occur Monday through Friday. Some carriers might deliver on Saturdays for residential addresses, but Sunday deliveries are not supported. No deliveries are made on major national public holidays."
+    },
+    {
+      "id": 21,
+      "question": "Can my package be left with a neighbor or safe spot?",
+      "answer": "Yes. You can leave specific instructions (e.g., 'Leave on back porch' or 'Leave with neighbor at #4') in the 'Delivery Notes' field during checkout. The driver will try their best to accommodate your request if it is safe to do so."
+    },
+    {
+      "id": 22,
+      "question": "How does contactless delivery work?",
+      "answer": "Contactless delivery is enabled by default for all shipments that do not require a signature. The carrier will place the package at your door, ring the bell, and step back to maintain safe distance, or leave it in your designated safe spot."
+    },
+    {
+      "id": 23,
+      "question": "Do you offer Cash on Delivery (COD)?",
+      "answer": "No, we do not accept Cash on Delivery (COD). All orders must be fully paid online via credit card, PayPal, or other available digital payment systems before they are processed and shipped."
+    },
+    {
+      "id": 24,
+      "question": "What if an item is missing from my order?",
+      "answer": "If your order has multiple items, they may be shipped in separate packages from different warehouses. Check your shipping confirmation emails for multiple tracking numbers. If all packages are delivered and an item is still missing, contact support within 48 hours."
+    },
+    {
+      "id": 25,
+      "question": "Are there limits for heavy/oversized items?",
+      "answer": "Oversized or heavy items (above 70 lbs / 32 kg) are shipped via freight carrier and require Curbside Delivery. The delivery driver will drop the shipment at your curb or driveway. You are responsible for moving it inside your property."
+    },
+    {
+      "id": 26,
+      "question": "Why is my tracking stuck on 'Label Created'?",
+      "answer": "'Label Created' means your order has been packed and a tracking number has been generated in our system. The status will update as soon as the carrier scans the parcel into their regional sorting facility, which normally occurs within 24 to 48 hours."
+    },
+    {
+      "id": 27,
+      "question": "Can the driver call me before delivery?",
+      "answer": "While you can request a pre-delivery phone call in your checkout delivery notes, we cannot guarantee the driver will comply. Delivery routes are highly automated, and drivers do not always carry company-issued mobile phones to make outbound calls."
+    },
+    {
+      "id": 28,
+      "question": "What if my package is returned to sender?",
+      "answer": "If a package is returned due to an invalid address, our team will contact you once it arrives back at our warehouse. You will have the option to pay a re-shipping fee to send it to a corrected address, or receive a refund minus the original shipping cost."
+    },
+    {
+      "id": 29,
+      "question": "Are there locations you cannot deliver to?",
+      "answer": "We deliver nationwide; however, extremely remote locations, island territories, or off-grid addresses may require extended transit times of an additional 5-10 business days. Some overnight or express options are entirely disabled for these remote zip codes."
+    },
+    {
+      "id": 30,
+      "question": "How do you ship hazardous materials (HAZMAT)?",
+      "answer": "Items classified as hazardous materials (HAZMAT), including flammable liquids, lithium batteries, and aerosol sprays, must be transported strictly via ground shipping due to aviation safety laws. Express, overnight, and international air shipping are unavailable for these products."
+    },
+    {
+      "id": 31,
+      "question": "Can I ship one order to multiple addresses?",
+      "answer": "No, our website architecture only supports a single shipping destination per checkout order. If you need to send individual items to different locations, you must place distinct, individual orders for each unique delivery address."
+    },
+    {
+      "id": 32,
+      "question": "Why is my international package stuck in customs?",
+      "answer": "International shipments are subject to random clearances and import inspections by local customs border authorities. Delays can range from 2 to 14 business days. We suggest monitoring the tracking link to see if they require you to pay duties or present documentation."
+    },
+    {
+      "id": 33,
+      "question": "What if my package is lost in transit?",
+      "answer": "If a courier formally confirms that a package is lost in transit, we will immediately initiate a priority replacement order for you at no additional fee. If the item is out of stock, we will issue a complete refund to your original payment method."
+    },
+    {
+      "id": 34,
+      "question": "How do I update default delivery instructions?",
+      "answer": "You can change your shipping preferences by logging into your customer account panel, navigating to 'My Address Book', clicking 'Edit' under your default address, and entering your updated notes into the permanent 'Delivery Instructions' field."
+    },
+    {
+      "id": 35,
+      "question": "Do you offer locker pickup options?",
+      "answer": "We currently do not partner directly with proprietary locker networks. However, if your package is routed via an eligible carrier, you can often use your tracking link on the carrier's portal to redirect the box to a local retail partner holding point."
+    },
+    {
+      "id": 36,
+      "question": "Can I combine two orders into one package?",
+      "answer": "If both orders are placed within a 30-minute window and have not yet entered our automated fulfillment pipeline, our support team may be able to combine them. Once an order status switches to 'Processing', it cannot be merged or altered."
+    },
+    {
+      "id": 37,
+      "question": "What if I receive someone else's package?",
+      "answer": "Please do not open the package. Check the label to verify the carrier name, then contact our customer service department immediately. We will generate a prepaid return pickup label or coordinate with the courier to have them retrieve the mistargeted box."
+    },
+    {
+      "id": 38,
+      "question": "What are the standard weight and size limits?",
+      "answer": "Standard residential and commercial shipping handles individual boxes weighing up to 70 lbs (32 kg) and measuring up to 108 inches in combined length and girth. Anything exceeding these parameters will automatically trigger special freight transport rules."
+    },
+    {
+      "id": 39,
+      "question": "Why does the checkout date differ from tracking?",
+      "answer": "The date displayed during checkout is our estimated delivery date based on normal operations. Once the package is picked up, the carrier generates a dynamic date based on live tracking parameters, weather conditions, and regional sort speeds. The carrier's date is the most accurate."
+    },
+    {
+      "id": 40,
+      "question": "Do you offer discreet packaging?",
+      "answer": "Yes. Most items ship in generic cardboard boxes, but if you want to ensure total privacy for high-value items or gifts, select the 'Ship in Discreet Packaging' checkbox during checkout to ensure no brand logos or item details are visible externally."
+    },
+    {
+      "id": 41,
+      "question": "Do you offer assembly or installation services?",
+      "answer": "Our standard delivery network operates strictly as a drop-off service. However, for select oversized heavy furniture or major appliance lines, you can purchase a 'White Glove Delivery' add-on at checkout, which includes unpacking, room placement, and minor assembly."
+    },
+    {
+      "id": 42,
+      "question": "What if my package is stolen from my door?",
+      "answer": "We advise filing an official incident report with your local police department immediately. Once you obtain a police report number, contact our support team within 7 days of the marked delivery date, and we will open a formal carrier theft investigation claim."
+    },
+    {
+      "id": 43,
+      "question": "Why did my order arrive in multiple boxes?",
+      "answer": "To expedite fulfillment, we distribute inventory across several geographic fulfillment hubs. If your order contains items stored in separate warehouses, they will be packaged independently and ship out as separate boxes with unique tracking numbers."
+    },
+    {
+      "id": 44,
+      "question": "How do you deliver to college dorms?",
+      "answer": "Deliveries to academic institutions are dropped off directly at the campus central mailroom or student housing package hub. The internal distribution from the mailroom to your hands is managed by your university's specific student housing guidelines."
+    },
+    {
+      "id": 45,
+      "question": "What does 'Delivery Exception' mean?",
+      "answer": "A 'Delivery Exception' indicates an unexpected event prevented delivery—such as an inaccessible gate, severe weather, an animal threat, or a missing unit number. The carrier will usually attempt delivery again on the following business day."
+    },
+    {
+      "id": 46,
+      "question": "Can I get a refund if express delivery is late?",
+      "answer": "If you paid extra for Express or Overnight shipping and the delay was caused by a carrier routing error (excluding extreme weather, customs issues, or natural disasters), reach out to us and we will issue a full refund for the premium shipping surcharge."
+    },
+    {
+      "id": 47,
+      "question": "Can I pick up my order from your warehouse?",
+      "answer": "No, our fulfillment facilities are heavily automated industrial zones closed to the general public for safety and liability reasons. All orders must be dispatched via our authorized third-party shipping couriers."
+    },
+    {
+      "id": 48,
+      "question": "How are international customs and taxes paid?",
+      "answer": "Depending on the country, orders are shipped either DDU (Delivered Duty Unpaid) or DDP (Delivered Duty Paid). If DDP is offered at checkout, taxes are pre-calculated and paid during purchase. If DDU, you must pay fees directly to the courier prior to package handover."
+    },
+    {
+      "id": 49,
+      "question": "What if my package was left in an unsafe spot?",
+      "answer": "Please take a photo of where the package was erroneously left and submit it to our team. We log these instances into our carrier service metrics to file complaints against the specific route driver to ensure future delivery adherence."
+    },
+    {
+      "id": 50,
+      "question": "Do you ship to freight forwarders?",
+      "answer": "Yes, we ship to verified freight forwarders. However, please note that our corporate liability ends entirely the moment the freight forwarder signs for and accepts the package at their domestic hub. We are not responsible for subsequent transit steps."
+    },
+    {
+      "id": 51,
+      "question": "Why does my order say 'Unfulfilled'?",
+      "answer": "'Unfulfilled' simply means that your order is safely in our database but has not yet been physically picked, packed, and assigned a shipping tracking barcode by our warehouse staff. This status updates within 24 hours."
+    },
+    {
+      "id": 52,
+      "question": "Are there price limits for P.O. Box shipping?",
+      "answer": "Yes, due to postal insurance limits and physical lockbox space restrictions, orders valued over $500 or weighing greater than 20 lbs cannot be sent to standard P.O. Boxes and require a physical street address for courier transport."
+    },
+    {
+      "id": 53,
+      "question": "What if my package is damaged by rain/snow?",
+      "answer": "If the carrier leaves a package exposed to extreme weather and the contents are ruined, take clear photos of the wet packaging and damaged product. Submit a ticket to support within 48 hours, and we will initiate a priority product replacement."
+    },
+    {
+      "id": 54,
+      "question": "Can I pause my subscription delivery?",
+      "answer": "Yes. Log into your account portal, navigate to the 'My Subscriptions' dashboard, select the active subscription tier, and click 'Pause Shipment'. You can select a specific resumption date to ensure nothing delivers while you are away."
+    },
+    {
+      "id": 55,
+      "question": "Why did my tracking courier change mid-transit?",
+      "answer": "This occurs with hybrid shipping models (like DHL eCommerce or FedEx SmartPost) where a commercial courier handles long-distance interstate transport, and then hands the package over to your local regional postal service for the final mile delivery."
+    },
+    {
+      "id": 56,
+      "question": "What if my tracking says 'Refused by Recipient' by mistake?",
+      "answer": "If your tracking shows 'Refused by Recipient' in error, contact our support team immediately. We will alert the carrier hub to halt the return process and request that they attempt another delivery to your address on the following business day."
+    },
+    {
+      "id": 57,
+      "question": "Can I pay for evening delivery?",
+      "answer": "Standard courier routes are run during normal daytime business hours. We cannot buy specific evening slots. However, you can manage delivery timings using third-party portals like UPS My Choice or FedEx Delivery Manager once tracking goes live."
+    },
+    {
+      "id": 58,
+      "question": "How do you deliver perishable items?",
+      "answer": "Perishable goods are packed inside insulated thermal liners accompanied by gel ice packs calculated to maintain safe internal temperatures for up to 72 hours. These items are exclusively funneled through Express air transit paths."
+    },
+    {
+      "id": 59,
+      "question": "How do I complain about a courier driver?",
+      "answer": "Because deliveries are handled by external networks (FedEx, UPS, DHL, USPS), you can provide us with the specific tracking number along with details of the event. We will escalate a formal service complaint directly to the courier's regional management."
+    },
+    {
+      "id": 60,
+      "question": "Does holiday season delay order fulfillment?",
+      "answer": "Yes, during peak annual shopping periods (November through December), high volumes can extend processing times by 1-2 business days. We strongly recommend completing holiday shopping early to avoid systemic carrier backlogs."
+    },
+    {
+      "id": 61,
+      "question": "What does 'Returned to Sender - Dead Mail' mean?",
+      "answer": "A 'Dead Mail' classification indicates the package label became unreadable or detached, and the carrier cannot identify the sender or recipient. Contact our team immediately so we can verify your address details and dispatch a new replacement box."
+    },
+    {
+      "id": 62,
+      "question": "Can I upgrade shipping speed after placing an order?",
+      "answer": "Shipping speeds can only be upgraded within 15 minutes of placing an order. Once the order details are electronically injected into our automated picking queues, the shipping tier is locked and cannot be manually modified."
+    },
+    {
+      "id": 63,
+      "question": "What documents are needed for KYC customs hold?",
+      "answer": "Certain nations require a national identity card, passport copy, or tax ID (like PAN in India or CPF in Brazil) for customs clearance. The courier handling your package will email or text you a secure link to upload these papers directly."
+    },
+    {
+      "id": 64,
+      "question": "Why is my package traveling away from my address?",
+      "answer": "Couriers use optimized hub-and-spoke distribution systems. Packages are frequently routed to large regional sorting facilities located in adjacent states before being sorted onto trucks heading back to your specific destination city."
+    },
+    {
+      "id": 65,
+      "question": "Is package insurance included automatically?",
+      "answer": "Yes, every package dispatched from our facilities includes basic loss and damage coverage up to a value of $100. For luxury goods or high-value electronics exceeding this threshold, we add supplementary insurance coverage at no extra cost to you."
+    },
+    {
+      "id": 66,
+      "question": "How are deliveries handled at commercial offices?",
+      "answer": "For large office buildings, drivers deliver directly to the centralized corporate mailroom or front desk reception desk. Individual office delivery to specific floors or cubicles is subject to the security policies of your building management."
+    },
+    {
+      "id": 67,
+      "question": "How do you ship backordered items?",
+      "answer": "If your order contains both in-stock and backordered items, we will ship the available stock immediately. The backordered products will be set as a separate order and shipped at no extra charge the moment inventory replenishes."
+    },
+    {
+      "id": 68,
+      "question": "Why did the driver leave a slip instead of ringing?",
+      "answer": "Drivers are under strict time constraints. If an intercom goes unanswered, is broken, or if the directory lacks your name, the driver will leave a notice to maintain safety and stay on schedule."
+    },
+    {
+      "id": 69,
+      "question": "Can I ship an order to my hotel room?",
+      "answer": "Yes, enter the hotel name, your full name (matching your check-in ID), and your room number in the address line. We recommend alerting the front desk to ensure they accept the box on your behalf."
+    },
+    {
+      "id": 70,
+      "question": "What if my package is seized by customs or authorities?",
+      "answer": "If a package is held by border authorities due to local regulatory changes or import limits, contact our support team. We will review the customs report and issue a refund or item replacement if the item is returned to us."
+    },
+    {
+      "id": 71,
+      "question": "Are your packaging materials eco-friendly?",
+      "answer": "Yes, our boxes are made from 100% recycled cardboard, and we use biodegradable cornstarch packing peanuts or air pillows that break down without harming the environment."
+    },
+    {
+      "id": 72,
+      "question": "Why did my delivery date disappear from tracking?",
+      "answer": "This happens when a package encounters an unexpected sorting backlog or severe weather delay. The date disappears while the system recalculates a realistic delivery target. The tracking will update as soon as it arrives at its next major destination hub."
+    },
+    {
+      "id": 73,
+      "question": "Can I use multiple promo codes for shipping?",
+      "answer": "No, our checkout system allows only one promotional code per transaction. If you have a free shipping code and a percentage-off product discount code, you will need to choose the option that offers the highest savings."
+    },
+    {
+      "id": 74,
+      "question": "What if my package was left with a neighbor who refuses to return it?",
+      "answer": "If a courier misdelivers your package to a neighbor and you cannot retrieve it, contact us immediately. We will treat the delivery as a misrouted shipment, file a recovery claim with the carrier, and arrange a replacement order for you."
+    },
+    {
+      "id": 75,
+      "question": "How long will the post office hold my package?",
+      "answer": "Most post offices and courier collection depots will hold a package for 5 to 14 calendar days after a missed delivery attempt. If the package is not claimed within that timeframe, it is automatically returned to sender."
+    }
+  ]
+}
